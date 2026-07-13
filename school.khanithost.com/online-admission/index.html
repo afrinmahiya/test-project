@@ -1,0 +1,746 @@
+<html>
+	
+<!-- Mirrored from school.khanithost.com/online-admission/ by HTTrack Website Copier/3.x [XR&CO'2014], Sat, 11 Jul 2026 08:17:28 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head>
+		<meta charset="utf-8">
+		<link rel="preconnect" href="https://fonts.googleapis.com/">
+		<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+		<link href="https://fonts.googleapis.com/css2?family=Baloo+Da+2&amp;display=swap" rel="stylesheet">
+		<script src="../../cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+		<title>Online Addmission Form</title>
+		<style>
+			*{
+				margin: 0px;
+				padding: 0px;
+			}
+			body, h1, h2, h3, h4, span, p, label, a, button, input, select, textarea {
+				font-family: 'Baloo Da 2', cursive;
+			}
+			body {
+				background: #eeeeee;
+			}
+			.stu-reguister-banner-web-logo {
+				width: 100%;
+				overflow: hidden;
+			}
+			.stu-reguister-banner-web-logo> img {
+				width: 100%;
+				overflow: hidden;
+				height: auto;
+			}
+			div#online-student-addmission-wrapper {
+				width: 960px;
+				background: #fff;
+				box-sizing: border-box;
+				padding: 20px;
+				margin: 0px auto;
+				text-align: center;
+			}
+			input.student-regis-snd-btn {
+				background-color: #007BFF;
+				color: #fff;
+				padding: 10px 20px;
+				border: none;
+				border-radius: 5px;
+				cursor: pointer;
+				font-weight: bold;
+				margin-top: 20px;
+			}
+			.columnStyleTopadmission {
+				border: 1px solid #03a9f4;
+				font-family: Noto Sans Bengali;
+				font-size: 11pt;
+				font-weight: bold;
+				text-align: center;
+				vertical-align: middle;
+				padding: 12px;
+				height: 5px;
+				background: linear-gradient(45deg, #03A9F4, white, #03a9f4);
+			}
+			.table-form-mini-title{
+				border: 1px solid #CCCCCC;
+				font-family: Noto Sans Bengali;
+				font-size: 14px;
+				font-weight: bold;
+				color: blue;
+				text-align: center;
+				border-top: none;
+				padding: 10px 0px;
+			}
+			.columnStyleLeft {
+				border-left: 1px solid #CCCCCC;
+				border-right: 1px solid #CCCCCC;
+				border-bottom: 1px solid #CCCCCC;
+				color: #000000;
+				text-align: right;
+				vertical-align: middle;
+				padding-right: 5px;
+				font-size: 16px;
+			}
+			.columnStyleRight {
+				border-right: 1px solid #CCCCCC;
+				border-bottom: 1px solid #CCCCCC;
+				color: #0C090A;
+				text-align: left;
+				padding: 4px;
+			}
+			div#online-student-addmission-wrapper> table {
+				margin: 0px;
+				width: 100%;
+			}
+			span#ContentPlaceHolderadmission> input, span#Contentasdfasdnishataddmission> input {
+				width: 100%;
+				box-sizing: border-box;
+				outline: none;
+				padding: 4px 10px;
+				border-radius: 5px;
+				background: #ffffff;
+				border: 1px dashed #000000;
+				font-size: 16px;
+			}   
+			span.kromic-nong-nn {
+				display: block;
+				text-align: center;
+				font-weight: bold;
+				padding: 4px 0px;
+				font-size: 32px;
+				margin-bottom: 20px;
+			}
+			div#online-student-addmission-wrapper> table tbody tr {
+				background: #fff;
+			}
+			input.student-regis-snd-btn {
+				background-color: #007BFF;
+				color: #fff;
+				padding: 10px 20px;
+				border: none;
+				border-radius: 5px;
+				cursor: pointer;
+				font-weight: bold;
+				margin-top: 20px;
+				font-size: 18px;
+			}
+			span#Contentasdfasdnishataddmission> select, span#ContentPlaceHolderadmission> select {
+				width: 100%;
+				box-sizing: border-box;
+				outline: none;
+				padding: 4px 10px;
+				border-radius: 5px;
+				background: #ffffff;
+				border: 1px dashed #000000;
+				font-size: 16px;
+			}
+			sup {
+				color: red;
+				font-weight: bold;
+				font-size: 16px;
+			}
+			.container-stu-admission-slip {
+				box-sizing: border-box;
+				padding: 20px;
+				background: #f3f3f3;
+				margin-bottom: 20px;
+				text-align: center;
+				border: 2px dashed green;
+			}
+			span.nishat-mini-notice {
+				display: block;
+				font-size: 17px;
+				margin-top: 10px;
+				font-weight: bold;
+				color: #FF5722;
+			}
+			button#copyButton {
+				display: inline-block;
+				padding: 4px 19px;
+				text-align: center;
+				outline: none;
+				border-radius: 30px;
+				background: linear-gradient(174deg, #78c408, #22720e);
+				color: #fff;
+				box-shadow: 0px 2px 5px -2px #000;
+				border: 3px solid #fff;
+				font-size: 17px;
+				font-weight: bold;
+				box-sizing: border-box;
+				cursor: pointer;
+				margin-top: 8px;
+			}
+			.container-stu-admission-slip> p {
+				font-size: 20px;
+			}
+			.container-stu-admission-slip> p span {
+				color: #009688;
+				font-weight: bold;
+			}
+			button.copied {
+				background: linear-gradient(174deg, #673AB7, #E91E63) !important;
+			}
+			.bkash-payment-guide {
+				margin-top: 20px;
+				margin-bottom: 20px;
+				background: #a7ff00;
+				box-sizing: border-box;
+				padding: 20px;
+				line-height: 31px;
+				font-size: 19px;
+				border-radius: 20px;
+			}
+			.payment-form-main-wrapper {
+				width: 100%;
+				overflow: hidden;
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				column-gap: 20px;
+			}
+			.payments-inputs {
+				display: flex;
+				align-items: center;
+				column-gap: 5px;
+				box-sizing: border-box;
+				padding: 5px;
+				background: #e2ff00;
+				border-radius: 5px;
+			}
+			.payments-inputs> input, .payments-inputs> select {
+				box-sizing: border-box;
+				padding: 5px;
+				font-size: 14px;
+				border: 1px dashed #000;
+				border-radius: 5px;
+				background: #fff;
+			}
+		</style>
+	</head>
+	<body>
+
+
+
+
+
+
+		
+
+
+
+
+		<div id="online-student-addmission-wrapper" style="overflow-x:auto;">
+			<span class="kromic-nong-nn" style="margin-bottom: 0px;">অনলাইন ভর্তি আবেদন ফরম</span>
+			
+			                                
+			<h3 style="margin-bottom: 37px; font-size: 17px;">প্রতিষ্ঠানঃ খান আইটি হোস্ট ডেমো উচ্চ বিদ্যালয়  | স্থাপিতঃ 1999 </h3>
+
+			                            
+			
+			
+			<form method="post" class="add_new_stu_addmission_form_wrapper" enctype="multipart/form-data">
+				<table cellpadding="3" cellspacing="0">
+					<tbody>
+						<tr>
+							<td colspan="6" class="columnStyleTopadmission">
+								ভর্তি ফরম - স্কুল শাখা (সামরিক/বেসামরিক)
+							</td>
+						</tr>
+						<tr>
+							<td class="columnStyleLeft">
+								কোন শ্রেণীতে ভর্তি হতে ইচ্ছুক:<sup>*</sup>
+							</td>
+							<td class="columnStyleRight" colspan="2">
+								<span id="ContentPlaceHolderadmission">
+									<select name="addmission_form_class" required="">
+										<option value="">নির্বাচন করুন</option>
+										<option value="৬ ষষ্ট শ্রেণী" >৬ ষষ্ট শ্রেণী</option><option value="৭ম শ্রেণী" >৭ম শ্রেণী</option><option value="৮ম শ্রেণী" >৮ম শ্রেণী</option><option value="৯ম শ্রেণী" >৯ম শ্রেণী</option>									</select>
+								</span>
+							</td>
+							<td class="columnStyleLeft" style="border-left: none;" colspan="2">
+								আবাসিক/অনাবাসিক:<sup>*</sup>
+							</td>
+							<td class="columnStyleRight">
+								<span id="Contentasdfasdnishataddmission">
+									<select name="addmission_form_abasik" required="">
+										<option value="">নির্বাচন করুন</option>
+										<option value="আবাসিক" >আবাসিক</option>
+										<option value="অনাবাসিক" >অনাবাসিক</option>
+									</select>
+								</span>
+							</td>
+						</tr>
+						<tr>
+							<td class="columnStyleLeft">
+								ছাত্র/ছাত্রীর পুরোনাম (স্পষ্ট অক্ষরে) বাংলায়:<sup>*</sup>
+							</td>
+							<td class="columnStyleRight" colspan="5">
+								<span id="ContentPlaceHolderadmission"><input type="text" name="addmission_form_stu_name_bn" value="" required="">
+								</span>
+							</td>
+						</tr>
+						<tr>
+							<td class="columnStyleLeft">
+								ইংরেজিতে (বড় অক্ষরে):<sup>*</sup>
+							</td>
+							<td class="columnStyleRight" colspan="5">
+								<span id="ContentPlaceHolderadmission"><input type="text" name="addmission_form_stu_name_en" value="" required="">
+								</span>
+							</td>
+						</tr>
+						<tr>
+							<td class="columnStyleLeft">
+								পিতার পুরোনাম (স্পষ্ট অক্ষরে) বাংলায়:<sup>*</sup>
+							</td>
+							<td class="columnStyleRight" colspan="5">
+								<span id="ContentPlaceHolderadmission"><input type="text" name="addmission_form_father_name_bn" value="" required="">
+								</span>
+							</td>
+						</tr>
+						<tr>
+							<td class="columnStyleLeft">
+								ইংরেজিতে (বড় অক্ষরে):<sup>*</sup>
+							</td>
+							<td class="columnStyleRight" colspan="5">
+								<span id="ContentPlaceHolderadmission"><input type="text" name="addmission_form_father_name_en" value="" required="">
+								</span>
+							</td>
+						</tr>
+						<tr>
+							<td class="columnStyleLeft">
+								মাতার পুরোনাম (স্পষ্ট অক্ষরে) বাংলায়:<sup>*</sup>
+							</td>
+							<td class="columnStyleRight" colspan="5">
+								<span id="ContentPlaceHolderadmission"><input type="text" name="addmission_form_mother_name_bn" value="" required="">
+								</span>
+							</td>
+						</tr>
+						<tr>
+							<td class="columnStyleLeft">
+								ইংরেজিতে (বড় অক্ষরে):<sup>*</sup>
+							</td>
+							<td class="columnStyleRight" colspan="5">
+								<span id="ContentPlaceHolderadmission"><input type="text" name="addmission_form_mother_name_en" value="" required>
+								</span>
+							</td>
+						</tr>
+						<tr>
+							<td class="columnStyleLeft">
+								পেশা:<sup>*</sup>
+							</td>
+							<td class="columnStyleRight">
+								<span id="ContentPlaceHolderadmission"><input type="text" name="addmission_form_f_pesa" value="" required="">
+								</span>
+							</td>
+							<td class="columnStyleLeft" style="
+															   width: 99px;
+															   ">
+								মাসিক আয়:<sup>*</sup>
+							</td>
+							<td class="columnStyleRight">
+								<span id="ContentPlaceHolderadmission"><input type="text" name="addmission_form_f_incom" value="" required="">
+								</span>
+							</td>
+							<td class="columnStyleLeft" style="border-left: none;">
+								লিঙ্গ:<sup>*</sup>
+							</td>
+							<td class="columnStyleRight">
+								<span id="Contentasdfasdnishataddmission">
+									<select name="addmission_form_stu_gender" required="">
+										<option value="">নির্বাচন করুন</option>
+										<option value="পুরুষ" >পুরুষ</option>
+										<option value="মহিলা" >মহিলা</option>
+									</select>
+								</span>
+							</td>
+						</tr>
+						<tr>
+							<td class="columnStyleLeft">
+								জন্ম তারিখ:<sup>*</sup>
+							</td>
+							<td class="columnStyleRight" colspan="2">
+								<span id="ContentPlaceHolderadmission"><input type="date" name="addmission_form_stu_dob" value="" required="">
+								</span>
+							</td>
+							<td class="columnStyleLeft" style="border-left: none;">
+								জন্ম নিবন্ধন নং:<sup>*</sup>
+							</td>
+							<td class="columnStyleRight" colspan="2">
+								<span id="Contentasdfasdnishataddmission"><input type="text" name="addmission_form_stu_dob_card_no" value="" required="">
+								</span>
+							</td>
+						</tr>
+						<tr>
+							<td class="columnStyleLeft" style="
+															   width: 273px;
+															   ">
+								জাতীয়তা:<sup>*</sup>
+							</td>
+							<td class="columnStyleRight">
+								<span id="ContentPlaceHolderadmission"><input type="text" name="addmission_form_stu_nationality" value="বাংলাদেশী" required="">
+								</span>
+							</td>
+							<td class="columnStyleLeft">
+								ধর্ম:<sup>*</sup>
+							</td>
+							<td class="columnStyleRight">
+								<span id="ContentPlaceHolderadmission">
+									<select name="addmission_form_stu_riligon" required="">
+										<option value="">নির্বাচন করুন</option>
+										<option value="Islam" >ইসলাম</option>
+										<option value="Hinduism" >হিন্দুধর্ম</option>
+										<option value="Buddhism" >বৌদ্ধধর্ম</option>
+										<option value="Christianity" >খ্রিষ্টানধর্ম</option>
+										<option value="BahaiFaith" >বাহাইধর্ম</option>
+										<option value="Jainism" >জৈনধর্ম</option>
+										<option value="Other" >অন্যান্য</option>
+									</select>
+								</span>
+							</td>
+							<td class="columnStyleLeft" style="border-left: none;width: 99px;">
+								বর্ণ/সম্প্রদায়:
+							</td>
+							<td class="columnStyleRight">
+								<span id="Contentasdfasdnishataddmission">
+									<select name="addmission_form_stu_religon_type">
+										<option value="">নির্বাচন করুন</option>
+										<option value="বাঙালি" >বাঙালি</option><option value="চাকমা" >চাকমা</option><option value="চাকমা (সন্ধিকোট)" >চাকমা (সন্ধিকোট)</option><option value="চাকমা (চাক)" >চাকমা (চাক)</option><option value="ক্ষত্রিয়" >ক্ষত্রিয়</option><option value="বিশ্বাসী (শহর)" >বিশ্বাসী (শহর)</option><option value="বিশ্বাসী (গ্রাম)" >বিশ্বাসী (গ্রাম)</option><option value="কটবো বৌদ্ধ" >কটবো বৌদ্ধ</option><option value="বৌদ্ধ (অন্যান্য)" >বৌদ্ধ (অন্যান্য)</option><option value="খ্রিষ্টান (রোমান ক্যাথলিক)" >খ্রিষ্টান (রোমান ক্যাথলিক)</option><option value="খ্রিষ্টান (প্রটেস্ট্যান্ট)" >খ্রিষ্টান (প্রটেস্ট্যান্ট)</option><option value="খ্রিষ্টান (অন্যান্য)" >খ্রিষ্টান (অন্যান্য)</option><option value="ইসলাম (সুন্নি)" >ইসলাম (সুন্নি)</option><option value="ইসলাম (শিয়া)" >ইসলাম (শিয়া)</option><option value="ইসলাম (অন্যান্য)" >ইসলাম (অন্যান্য)</option><option value="হিন্দু" >হিন্দু</option><option value="বুদ্ধ" >বুদ্ধ</option><option value="সিখ" >সিখ</option><option value="জৈন" >জৈন</option><option value="অশ্রমী" >অশ্রমী</option><option value="খাঁড়" >খাঁড়</option><option value="ত্রিবল" >ত্রিবল</option><option value="মর্ম্মণ্ডী" >মর্ম্মণ্ডী</option><option value="অগ্নিকুল" >অগ্নিকুল</option><option value="মিউসলিম (অন্যান্য)" >মিউসলিম (অন্যান্য)</option><option value="খাসি" >খাসি</option><option value="গড়ও" >গড়ও</option><option value="খান" >খান</option><option value="পাহাড়ি" >পাহাড়ি</option><option value="মার্ম্মণ্ডী (অন্যান্য)" >মার্ম্মণ্ডী (অন্যান্য)</option><option value="পাথান" >পাথান</option><option value="মালপা" >মালপা</option><option value="সাঁইবান" >সাঁইবান</option><option value="গারো" >গারো</option><option value="ছাগল" >ছাগল</option><option value="মোচ" >মোচ</option><option value="খেম" >খেম</option><option value="বৌদ্ধ (অন্যান্য)" >বৌদ্ধ (অন্যান্য)</option><option value="খাছী" >খাছী</option><option value="সান্তাল" >সান্তাল</option><option value="চিরজীবী" >চিরজীবী</option><option value="ম্রহ্মণ" >ম্রহ্মণ</option><option value="চিত্রকর" >চিত্রকর</option><option value="মিউসলিম (সুন্নি, অন্যান্য)" >মিউসলিম (সুন্নি, অন্যান্য)</option><option value="খাসি (অন্যান্য)" >খাসি (অন্যান্য)</option><option value="কাচারি" >কাচারি</option><option value="মেক্সি" >মেক্সি</option><option value="বাঁশ্য" >বাঁশ্য</option><option value="বর্ণজীবী (অন্যান্য)" >বর্ণজীবী (অন্যান্য)</option><option value="খেম চুঁমু" >খেম চুঁমু</option><option value="অস্থিরা" >অস্থিরা</option><option value="চুদা" >চুদা</option><option value="বড্ডো" >বড্ডো</option><option value="মিম" >মিম</option><option value="অছু" >অছু</option><option value="অগ্নিবাংশী" >অগ্নিবাংশী</option><option value="জনগণ (অন্যান্য)" >জনগণ (অন্যান্য)</option><option value="মিউসলিম (অন্যান্য)" >মিউসলিম (অন্যান্য)</option><option value="মাল্যা" >মাল্যা</option><option value="মিউসলিম (মিয়া)" >মিউসলিম (মিয়া)</option><option value="স্যাঁদু" >স্যাঁদু</option><option value="আইন্দ্র" >আইন্দ্র</option><option value="পথঞ্চুলি" >পথঞ্চুলি</option><option value="বাঁট" >বাঁট</option><option value="বিশ্বাসী (অন্যান্য)" >বিশ্বাসী (অন্যান্য)</option><option value="অস্থিতা" >অস্থিতা</option><option value="গাব্বরা" >গাব্বরা</option><option value="মালকে" >মালকে</option><option value="চুন্ড" >চুন্ড</option><option value="মুচি" >মুচি</option><option value="খাইন্চ" >খাইন্চ</option><option value="কাশ্যাপ" >কাশ্যাপ</option><option value="সিংগ্যার" >সিংগ্যার</option><option value="কোরু" >কোরু</option><option value="বিশ্বাসী (অন্যান্য)" >বিশ্বাসী (অন্যান্য)</option><option value="গুড়িয়া" >গুড়িয়া</option><option value="মিউসলিম (অন্যান্য)" >মিউসলিম (অন্যান্য)</option><option value="খাসী" >খাসী</option><option value="মাল্যা (অন্যান্য)" >মাল্যা (অন্যান্য)</option><option value="সিংগ্যার (অন্যান্য)" >সিংগ্যার (অন্যান্য)</option><option value="মেরু" >মেরু</option><option value="মুখো" >মুখো</option><option value="সেন্দু" >সেন্দু</option><option value="বিশ্বাসী (অন্যান্য)" >বিশ্বাসী (অন্যান্য)</option><option value="মেরু (অন্যান্য)" >মেরু (অন্যান্য)</option><option value="মেছ" >মেছ</option><option value="তামা" >তামা</option><option value="বাণিক" >বাণিক</option><option value="সাদ্গুব্বরা" >সাদ্গুব্বরা</option><option value="মোচ (অন্যান্য)" >মোচ (অন্যান্য)</option><option value="মাছে" >মাছে</option><option value="সিংগু" >সিংগু</option><option value="সেম্বা" >সেম্বা</option><option value="বাছা" >বাছা</option><option value="মিউসলিম (সুন্নি, দ্বীতীয়)" >মিউসলিম (সুন্নি, দ্বীতীয়)</option><option value="মুছ" >মুছ</option><option value="মান্দা" >মান্দা</option><option value="অচে" >অচে</option><option value="মিউসলিম (অন্যান্য)" >মিউসলিম (অন্যান্য)</option><option value="পূঞ্জা" >পূঞ্জা</option>									</select>
+
+								</span>
+							</td>
+						</tr>
+						<tr>
+							<td class="columnStyleLeft">
+								চিঠিপত্র আদান-প্রদানের ঠিকানা:<sup>*</sup>
+							</td>
+							<td class="columnStyleRight" colspan="5">
+								<span id="ContentPlaceHolderadmission"><input type="text" name="addmission_form_latter_adress" value="" required="">
+								</span>
+							</td>
+						</tr>
+						<tr>
+							<td class="columnStyleLeft">
+								বর্তমান ঠিকানা:<sup>*</sup>
+							</td>
+							<td class="columnStyleRight" colspan="2">
+								<span id="ContentPlaceHolderadmission"><input type="text" name="addmission_form_stu_persent_adress" value="" required="">
+								</span>
+							</td>
+							<td class="columnStyleLeft" style="border-left: none;">
+								মোবাইল নম্বর:<sup>*</sup>
+							</td>
+							<td class="columnStyleRight" colspan="2">
+								<span id="Contentasdfasdnishataddmission"><input type="text" name="addmission_form_f_phone_number" value="" required="">
+								</span>
+							</td>
+						</tr>
+						<tr>
+							<td class="columnStyleLeft">
+								স্থানীয় ঠিকানা: গ্রাম:<sup>*</sup>
+							</td>
+							<td class="columnStyleRight">
+								<span id="ContentPlaceHolderadmission"><input type="text" name="addmission_form_stu_gram" value="" required>
+								</span>
+							</td>
+							<td class="columnStyleLeft">
+								ডাকঘর:<sup>*</sup>
+							</td>
+							<td class="columnStyleRight">
+								<span id="ContentPlaceHolderadmission"><input type="text" name="addmission_form_post_office" value="" required="">
+								</span>
+							</td>
+							<td class="columnStyleLeft" style="border-left: none;">
+								থানা:<sup>*</sup>
+							</td>
+							<td class="columnStyleRight">
+								<span id="Contentasdfasdnishataddmission"><input type="text" name="addmission_form_thana" value="" required="">
+								</span>
+							</td>
+						</tr>
+						<tr style="
+								   background: none;
+								   ">
+							<td class="columnStyleRight" colspan="6" style="
+																			border: none;
+																			border-bottom: 1px solid #ddd;
+																			text-align: center;
+																			font-size: 19px;
+																			padding: 11px;
+																			font-weight: bold;
+																			color: #4CAF50;
+																			">
+								পিতা-মাতার অবর্তমানে স্থানীয় অভিভাবকের তথ্য
+							</td>
+						</tr>
+						<tr>
+							<td class="columnStyleLeft">
+								পিতা-মাতার অবর্তমানে অভিভাবকের নাম:
+							</td>
+							<td class="columnStyleRight" colspan="2">
+								<span id="ContentPlaceHolderadmission"><input type="text" name="addmission_form_another_gardian" value="">
+								</span>
+							</td>
+							<td class="columnStyleLeft" style="border-left: none;">
+								পেশা:
+							</td>
+							<td class="columnStyleRight" colspan="2">
+								<span id="Contentasdfasdnishataddmission"><input type="text" name="addmission_form_a_garian_pesa" value="">
+								</span>
+							</td>
+						</tr>
+						<tr>
+							<td class="columnStyleLeft">
+								বর্তমান ঠিকানা:
+							</td>
+							<td class="columnStyleRight" colspan="2">
+								<span id="ContentPlaceHolderadmission"><input type="text" name="addmission_form_a_gardian_p_adres" value="">
+								</span>
+							</td>
+							<td class="columnStyleLeft" style="border-left: none;">
+								মোবাইল নম্বর:
+							</td>
+							<td class="columnStyleRight" colspan="2">
+								<span id="Contentasdfasdnishataddmission"><input type="text" name="addmission_form_a_gardian_phone_no" value="">
+								</span>
+							</td>
+						</tr>
+						<tr style="
+								   background: none;
+								   ">
+							<td class="columnStyleRight" colspan="6" style="
+																			border: none;
+																			border-bottom: 1px solid #ddd;
+																			text-align: center;
+																			font-size: 19px;
+																			padding: 11px;
+																			font-weight: bold;
+																			color: #4CAF50;
+																			">
+								শিক্ষার্থী পূর্বে যে প্রতিষ্ঠানে অধ্যয়ন করেছে তার বিবরণ:
+							</td>
+						</tr>
+						<tr style="
+								   ">
+							<td class="columnStyleLeft">
+								প্রতিষ্ঠানের নাম:
+							</td>
+							<td class="columnStyleRight">
+								<span id="ContentPlaceHolderadmission"><input type="text" name="addmission_form_stu_befor_scl_name" value="">
+								</span>
+							</td>
+							<td class="columnStyleLeft">
+								শ্রেণী:
+							</td>
+							<td class="columnStyleRight">
+								<span id="ContentPlaceHolderadmission">
+									<select name="addmission_form_what_class">
+										<option value="">নির্বাচন করুন</option>
+										<option value="৬ ষষ্ট শ্রেণী" >৬ ষষ্ট শ্রেণী</option><option value="৭ম শ্রেণী" >৭ম শ্রেণী</option><option value="৮ম শ্রেণী" >৮ম শ্রেণী</option><option value="৯ম শ্রেণী" >৯ম শ্রেণী</option>  
+									</select>
+								</span>
+							</td>
+							<td class="columnStyleLeft" style="border-left: none;">
+								রোল:
+							</td>
+							<td class="columnStyleRight">
+								<span id="Contentasdfasdnishataddmission"><input type="text" name="addmission_form_what_roll" value="">
+								</span>
+							</td>
+						</tr>
+						<tr>
+							<td class="columnStyleLeft">
+								বিদ্যালয় ত্যাগের কারণ:
+							</td>
+							<td class="columnStyleRight" colspan="5">
+								<span id="ContentPlaceHolderadmission"><input type="text" name="addmission_form_scl_exit_reson" value="">
+								</span>
+							</td>
+						</tr>
+						<tr>
+							<td class="columnStyleLeft">
+								বিদ্যালয় ত্যাগের ছাড়পত্র নং:
+							</td>
+							<td class="columnStyleRight" colspan="2">
+								<span id="ContentPlaceHolderadmission"><input type="text" name="addmission_form_b_scl_exit_l_no" value="">
+								</span>
+							</td>
+							<td class="columnStyleLeft" style="border-left: none;">
+								তারিখ:
+							</td>
+							<td class="columnStyleRight" colspan="2">
+								<span id="Contentasdfasdnishataddmission"><input type="date" name="addmission_form_b_exit_date" value="">
+								</span>
+							</td>
+						</tr>
+						<tr>
+							<td class="columnStyleLeft">
+								পূর্বের প্রতিষ্ঠানের সহপাঠ কার্যক্রম বিবরণ:
+							</td>
+							<td class="columnStyleRight" colspan="5">
+								<span id="ContentPlaceHolderadmission"><input type="text" name="addmission_form_b_scl_edu_system" value="">
+								</span>
+							</td>
+						</tr>
+						<tr>
+							<td class="columnStyleLeft">
+								শিক্ষার্থী বৃত্তিপ্রাপ্ত হলে তার বিবরণ: শ্রেণী:
+							</td>
+							<td class="columnStyleRight" colspan="2">
+								<span id="ContentPlaceHolderadmission"><input type="text" name="addmission_form_stu_brtti_class" value="">
+								</span>
+							</td>
+							<td class="columnStyleLeft" style="border-left: none;" colspan="2">
+								গ্রেড: ট্যালেন্টপুল/সাধারণ:
+							</td>
+							<td class="columnStyleRight">
+								<span id="Contentasdfasdnishataddmission">
+									<select name="addmission_form_britti_grade_type">
+										<option value="">নির্বাচন করুন</option>
+										<option value="ট্যালেন্টপুল" >ট্যালেন্টপুল</option>
+										<option value="সাধারণ" >সাধারণ</option>
+									</select>
+								</span>
+							</td>
+						</tr>
+						<tr style="
+								   background: none;
+								   ">
+							<td class="columnStyleRight" colspan="6" style="
+																			border: none;
+																			text-align: center;
+																			font-size: 16px;
+																			padding: 11px;
+																			font-weight: bold;
+																			color: #FF5722;
+																			">
+								(বৃত্তিপ্রাপ্ত হলে গেজেটের সত্যায়িত ফটোকপি এবং বৃত্তির টাকা অনুত্তোলন সার্টিফিকের্ট সংযুক্ত করতে হবে)
+							</td>
+						</tr>
+						<tr>
+							<td class="columnStyleTopadmission" colspan="6">
+								৯ম ও ১০ম শ্রেণীর শিক্ষার্থীর জন্য:
+							</td>
+						</tr>
+						<tr>
+							<td class="columnStyleLeft">
+								পূর্বের প্রতিষ্ঠানের পঠিত বিষয়সমূহ
+							</td>
+							<td class="columnStyleRight" colspan="5">
+								<span id="ContentPlaceHolderadmission"><input type="text" name="addmission_form_beafore_scl_subject" value="">
+								</span>
+							</td>
+						</tr>
+						<tr>
+							<td class="columnStyleLeft" colspan="2">
+								পূর্বের প্রতিষ্ঠানের ইএসআইএফ (eSIF) ফরম পূরণ করা হয়েছে কিনা?
+							</td>
+							<td class="columnStyleRight" colspan="4">
+								<span id="ContentPlaceHolderadmission">
+									<label>
+										<input type="radio" name="addmission_form_esif_y_or_n" value="হ্যাঁ" >
+										হ্যাঁ - হয়েছে
+									</label><br>
+
+									<label>
+										<input type="radio" name="addmission_form_esif_y_or_n" value="না" >
+										না - হয়নি
+									</label>
+								</span>
+							</td>
+						</tr>
+						<tr>
+							<td class="columnStyleTopadmission" colspan="6">
+								শিক্ষার্থীর (2''x2'', 4''x6'') সাইজ এর ছবি আপলোড করুন
+							</td>
+						</tr>
+						<tr>
+							<td class="columnStyleLeft">
+								ছবি:<sup>*</sup>
+							</td>
+							<td class="columnStyleRight" colspan="5">
+								<span id="ContentPlaceHolderadmission"><input type="file" name="addmission_form_stu_photo" value="" required=""></span>
+							</td>
+						</tr>
+
+
+
+
+
+
+						<tr style="
+								   background: none;
+								   ">
+							<td class="columnStyleRight" colspan="6" style="
+																			border: none;
+																			text-align: center;
+																			font-size: 16px;">
+								<div class="bkash-payment-guide">
+									<p class="strong-pay-text">
+										<strong>ভর্তি ফরম ফিলাপ বাবদ:  এই বিকাশ/নগদ/রকেট নম্বরে  টাকা সেন্ড মানি করুন।</strong>									</p>
+
+									<p>
+										এরপর <strong>পেমেন্ট এর মাদ্ধম সিলেক্ট করুন</strong>।
+									</p>
+
+									<p>
+										তারপর <strong>আপনার কাঙ্খিত বিকাশ/নগদ/রকেট নম্বরটি নিচে ইনপুট করুন</strong> সেই সাথে <strong>TrxID</strong> টি দিন।
+									</p>
+
+									<p>
+										এর পর <strong>"আবেদন বাটন এ ক্লিক করুণ"</strong>।
+									</p>
+								</div>
+							</td>
+						</tr>
+
+						<tr>
+							<td colspan="6" style=" border: none; text-align: center; font-size: 16px;">
+								<div class="payment-form-main-wrapper">
+									<div class="payments-inputs">
+										<span>পেমেন্ট মেথড</span>
+										<select name="pay_method" required="">
+											<option>কি মাদ্ধমে টাকা পাঠিয়েছেন?</option>
+											<option value="বিকাশ">বিকাশ (Bkash) - Bkash</option>
+											<option value="নগদ">নগদ (Nagad) - Nagad</option>
+											<option value="রকেট">রকেট (Rocket) - Rocket</option>
+										</select>
+									</div>
+
+									<div class="payments-inputs">
+										<span>পেমেন্ট পাঠানো ফোন নম্বর</span>
+										<input type="text" name="pay_number" value="" placeholder="EX: 01700000000" required="">
+										<input type="hidden" name="pay_amount" value="">
+									</div>
+
+									<div class="payments-inputs">
+										<span>TrxID টি দিন</span>
+										<input type="text" name="pay_trxid" value="" placeholder="TrxID: KA54G5U&U" required="">
+									</div>
+								</div>
+							</td>
+						</tr>
+
+
+
+
+					</tbody>
+				</table>
+
+				<input type="submit" value="আবেদন করুন" name="student_admission_submit" class="student-regis-snd-btn">
+			</form> 
+
+		</div>	   
+
+
+
+
+
+
+
+
+				
+
+
+
+
+	</body>
+
+<!-- Mirrored from school.khanithost.com/online-admission/ by HTTrack Website Copier/3.x [XR&CO'2014], Sat, 11 Jul 2026 08:17:28 GMT -->
+</html>
